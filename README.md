@@ -6,3 +6,6 @@ A practical demonstration of GitHub branching, commits, pull requests, AI-assist
 
 - `index.html` - homepage
 - `styles.css` - basic styling
+
+## github
+https://github.com/Jain-Mohansh
